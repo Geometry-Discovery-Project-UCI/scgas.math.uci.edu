@@ -44,11 +44,6 @@
       financial support using the online registration form before
       {{ registrationEndsAt }}.
     </p>
-    <p>
-      We also extend our thanks to our Media Sponsor,
-      <a :href="Video" target="_blank"> Joseph Cinemato</a>, and his company and
-      his company, Lanucana Studios, for their video recording support.
-    </p>
   </div>
 
   <div>
