@@ -44,6 +44,14 @@
       financial support using the online registration form before
       {{ registrationEndsAt }}.
     </p>
+    <p>
+      The organizers have not appointed any travel agency, hotel booking
+      company, or third-party service to contact participants on behalf of the
+      conference. If you receive a message from a company claiming to arrange
+      accommodation for this conference, it is not authorized by the organizers.
+      Please do not provide personal or payment information to such companies.
+      If in doubt, please contact the organizers directly.
+    </p>
   </div>
 
   <div>
