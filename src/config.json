@@ -15,7 +15,7 @@
     ],
     "registrationUrl": "https://forms.gle/tvNPUkuHWktZwNuP6",
     "feeUrl": "https://secure.touchnet.net/C21570_ustores/web/store_main.jsp?STOREID=572&SINGLESTORE=true",
-    "posterUrl": "pdfs/posters/2025-poster.pdf",
+    "posterUrl": "pdfs/posters/2027-poster.pdf",
     "Video": "https://www.josephcinemato.com",
 
 
@@ -94,7 +94,7 @@
             },
             {
                 "time": "3:00PM - 3:50PM",
-                "activity": "Valentino Tosatti",
+                "activity": "",
                 "isSpeech": false,
                 "title": "Immortal solutions of the Kähler-Ricci flow",
                 "abstract": "I will discuss the problem of understanding the long-time behavior of Ricci flow on a compact Kähler manifold, assuming that a solution exists for all positive time. Inspired by an analogy with the minimal model program in algebraic geometry, Song and Tian posed several conjectures which describe this behavior. I will report on recent work (joint with Hein and Lee) which confirms these conjectures.",

@@ -60,12 +60,6 @@ export const FELIX_SCHULZE: Participant = {
   institute: Institute.WARWICK_UNIVERSITY,
 };
 
-export const NATASA_SESUM: Participant = {
-  name: "Nataša Šešum",
-  link: "",
-  institute: Institute.RUTGERS_UNIVERSITY,
-};
-
 export const ZHIHAN_WANG: Participant = {
   name: "Zhihan Wang",
   link: "",
