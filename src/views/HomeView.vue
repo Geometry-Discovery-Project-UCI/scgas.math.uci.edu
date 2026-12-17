@@ -34,15 +34,19 @@
   <div>
     <h1>Conference Support</h1>
     <p>
-      The SCGAS conferences have been continuously funded by the National
+      The SCGAS conferences have a long history of support from the National
       Science Foundation.
     </p>
     <p>
-      The NSF funds provide support for the travel and conference expenses of
-      participants with priority given to graduate students and recent Ph.D's.
-      If you would like to apply for support, please register and request
-      financial support using the online registration form before
-      {{ registrationEndsAt }}.
+      For the 32nd SCGAS, financial support for travel and conference expenses
+      is anticipated, subject to approval of a pending NSF grant. Priority will
+      be given to graduate students and recent Ph.D. recipients.
+    </p>
+    <p>
+      To request financial support, please complete the online registration form
+      by Friday, February 12, 2027. All financial support is contingent upon NSF
+      funding approval, and reimbursements will be made
+      <strong> after the conference.</strong>
     </p>
     <p>
       The organizers have not appointed any travel agency, hotel booking

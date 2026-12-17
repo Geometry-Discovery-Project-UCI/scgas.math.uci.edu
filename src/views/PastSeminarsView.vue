@@ -429,7 +429,7 @@
       <li>Gábor Székelyhidi, Northwestern</li>
     </ul>
     <h2>
-      The 29th SCGAS, UCI, April 13-14, 2024 (<a
+      The 29th SCGAS, UCSD, April 13-14, 2024 (<a
         :href="XXIXposterUrl"
         class="hover-shadow"
         target="_blank"
@@ -447,6 +447,48 @@
       <li>Song Sun, Berkeley / Zhejiang U</li>
       <li>Guofang Wei, UCSB</li>
       <li>Xin Zhou, Cornell</li>
+    </ul>
+    <h2>
+      <a href="/archive/2025/"> The 30th SCGAS, UCI, February 8-9, 2025 </a>
+      (<a
+        :href="XXXposterUrl"
+        class="hover-shadow"
+        target="_blank"
+        :style="{
+          color: 'black',
+        }"
+        >poster</a
+      >)
+    </h2>
+    <ul>
+      <li>Zhongshan An, Michigan</li>
+      <li>Simon Brendle, Columbia U</li>
+      <li>Alice Chang, Princeton U</li>
+      <li>Pengfei Guan, McGill U</li>
+      <li>Christos Mantoulidis, Rice U</li>
+      <li>Valentino Tosatti, NYU</li>
+      <li>Ryan Unger, Stanford U</li>
+    </ul>
+    <h2>
+      The 31st SCGAS, UCSD, April 4-5, 2026 (<a
+        :href="XXXIposterUrl"
+        class="hover-shadow"
+        target="_blank"
+        :style="{
+          color: 'black',
+        }"
+        >poster</a
+      >)
+    </h2>
+    <ul>
+      <li>Richard Bamler, UC Berkeley</li>
+      <li>Jeff Cheeger, Courant</li>
+      <li>Michael Douglas, Harvard CMSA</li>
+      <li>Mark Haskins, Duke U</li>
+      <li>Daniel Ketover, Rutgers U</li>
+      <li>Inwon Kim, UCLA</li>
+      <li>Mingyang Li, Stony Brook U</li>
+      <li>Lu Wang, Yale U</li>
     </ul>
   </div>
 </template>
@@ -474,6 +516,7 @@ export default defineComponent({
       XXVIIIwebUrl: config.XXVIIIwebUrl,
       XXVIIIposterUrl: config.XXVIIIposterUrl,
       XXIXposterUrl: config.XXIXposterUrl,
+      XXXposterUrl: config.XXXposterUrl,
     };
   },
 });
